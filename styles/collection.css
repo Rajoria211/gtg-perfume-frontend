@@ -1,0 +1,153 @@
+.collection-section {
+  width: 1327px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 142px;
+  gap: 50px;
+}
+
+@media (max-width: 1024px) {
+  .collection-section {
+    width: 90%;
+    margin: 100px auto 0;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .collection-section {
+    width: 95%;
+    margin-top: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .collection-section {
+    width: calc(100% - 24px);
+    margin: 60px 12px 0;
+  }
+}
+
+.our-collection-card {
+  max-width: 626px;
+  display: flex;
+  flex-direction: column;
+  gap: 33px;
+}
+
+@media (max-width: 1024px) {
+  .our-collection-card {
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+.our-collection-title {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 600;
+  color: rgba(3, 46, 21, 1);
+}
+
+@media (max-width: 768px) {
+  .our-collection-title {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .our-collection-title {
+    font-size: 22px;
+  }
+}
+
+.signature-scents {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+@media (max-width: 480px) {
+  .signature-scents {
+    gap: 10px;
+  }
+}
+
+.uncollasped-tab,
+.collapsed-tab {
+  padding: 1px 28px;
+  border: 1px solid rgba(205, 205, 205, 1);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.collapsed-tab:hover {
+  border-color: rgba(0, 0, 0, 1);
+  background-color: rgba(0, 0, 0, 0.05);
+  transform: translateX(5px);
+}
+
+.uncollasped-tab {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 768px) {
+  .uncollasped-tab,
+  .collapsed-tab {
+    padding: 1px 15px;
+  }
+}
+
+.uncollasped-tab .title,
+.collapsed-tab .title {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 20px;
+  color: rgba(3, 46, 21, 1);
+}
+
+@media (max-width: 768px) {
+  .uncollasped-tab .title,
+  .collapsed-tab .title {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .uncollasped-tab .title,
+  .collapsed-tab .title {
+    font-size: 14px;
+  }
+}
+
+.collection-section img {
+  max-width: 100%;
+  height: auto;
+  transition: transform 0.5s ease;
+  border-radius: 8px;
+}
+
+.collection-section img:hover {
+  transform: scale(1.05);
+}
+
+.collapsed-tab {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.uncollasped-tab span {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.collection-description {
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 20.23px;
+  color: rgba(102, 102, 102, 1);
+}

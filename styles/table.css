@@ -1,0 +1,235 @@
+.comparison-section {
+  padding: 80px 0;
+}
+
+@media (max-width: 768px) {
+  .comparison-section {
+    padding: 50px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .comparison-section {
+    padding: 30px 12px;
+  }
+}
+
+.comparison-container {
+  width: 951px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+@media (max-width: 1024px) {
+  .comparison-container {
+    width: 90%;
+  }
+}
+
+@media (max-width: 768px) {
+  .comparison-container {
+    width: 95%;
+  }
+}
+
+.comparison-title {
+  font-size: 36px;
+  font-weight: 600;
+  color: rgba(3, 46, 21, 1);
+  margin-bottom: 40px;
+}
+
+@media (max-width: 768px) {
+  .comparison-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .comparison-title {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-bottom: 40px;
+  text-align: center;
+  vertical-align: middle;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .comparison-table {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .comparison-table {
+    font-size: 12px;
+  }
+}
+
+.comparison-table th,
+.comparison-table td {
+  padding: 20px 15px;
+  border-bottom: 1px solid rgba(230, 230, 230, 1);
+  color: rgba(102, 102, 102, 1);
+  vertical-align: middle;
+  transition: background-color 0.3s ease;
+}
+
+.comparison-table tbody tr:hover {
+  background-color: rgba(0, 201, 80, 0.05);
+}
+
+@media (max-width: 768px) {
+  .comparison-table th,
+  .comparison-table td {
+    padding: 12px 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .comparison-table th,
+  .comparison-table td {
+    padding: 8px 4px;
+  }
+}
+
+.brand img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .brand img {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .brand img {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+.first-column {
+  text-align: left;
+  color: rgba(102, 102, 102, 1);
+  font-weight: 600;
+  font-size: 16px;
+  padding-left: 30px;
+}
+
+.comparison-table th {
+  font-weight: 600;
+  color: #032e15;
+  padding: 30px 15px;
+  border-bottom: 1px solid rgba(230, 230, 230, 1);
+}
+
+.quality-col {
+  font-size: 16px;
+  font-weight: 700;
+  color: rgba(50, 45, 45, 1);
+  line-height: 23px;
+  text-align: left;
+  width: 30%;
+  padding-left: 30px;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.brand span {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.highlight-col,
+.highlight-col-first {
+  background: rgba(224, 247, 233, 1);
+  font-weight: 600;
+  color: rgba(3, 46, 21, 1);
+  border-bottom: 1px solid rgba(230, 230, 230, 1);
+}
+
+.highlight-col-first {
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.icon {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 14px 14px;
+  vertical-align: middle;
+}
+
+.icon.check {
+  background-color: rgba(3, 46, 21, 1);
+  border-radius: 50%;
+  background-image: url("../assests/icons/check-white-icon.svg");
+}
+
+.icon.cross {
+  border: 1.5px solid rgba(200, 200, 200, 1);
+  border-radius: 50%;
+  background-color: transparent;
+  background-image: url("../assests/icons/cross-icon.svg");
+  background-size: 10px 10px;
+}
+
+.icon.check-white {
+  border: 1.5px solid rgba(200, 200, 200, 1);
+  border-radius: 50%;
+  background-color: transparent;
+  background-image: url("../assests/icons/check-icon.svg");
+  background-size: 12px 12px;
+}
+
+.risk-free-btn {
+  margin-top: 40px;
+  padding: 15px 35px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(90deg, rgba(3, 46, 21, 1), rgba(1, 102, 48, 1));
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.risk-free-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(3, 46, 21, 0.3);
+}
